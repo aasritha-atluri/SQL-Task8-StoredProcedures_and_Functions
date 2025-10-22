@@ -3,6 +3,10 @@
 This repository contains SQL examples for **Task 8** of the SQL Developer Internship.  
 It demonstrates how to create and use **stored procedures** and **functions** in the Library Management System database.
 
+## Prerequisite
+Before running this script, please make sure you have already created the tables from **Task 1**.  
+You can find it here: [Library-Management-Schema](https://github.com/aasritha-atluri/Library-Management-Schema) and also insert data from **SQL-Task 2**.
+
 
 ## Objective
 Learn to create **reusable SQL blocks** that:
